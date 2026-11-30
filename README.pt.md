@@ -36,7 +36,7 @@ Não é fácil para falantes de português a viver no estrangeiro manter contact
 - RTP 2
 - SIC
 - TVI
-- RTP 3
+- RTP Notícias
 - SIC Notícias
 - CNN Portugal
 - Euronews PT
