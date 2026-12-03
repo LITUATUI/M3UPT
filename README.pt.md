@@ -39,6 +39,7 @@ Não é fácil para falantes de português a viver no estrangeiro manter contact
 - RTP Notícias
 - SIC Notícias
 - CNN Portugal
+- CNN Brasil
 - Euronews PT
 - ARTV
 - RTP Memória
@@ -48,6 +49,9 @@ Não é fácil para falantes de português a viver no estrangeiro manter contact
 - RTP Internacional
 - TVI Internacional
 - Porto Canal
+- V+ TVI
+- TVI Ficção
+- TVI Reality
 - Euronews EN
 - Euronews ES
 - Euronews IT

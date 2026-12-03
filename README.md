@@ -37,6 +37,7 @@ It's not easy for Portuguese speakers living abroad stay in touch with their cul
 - RTP Notícias
 - SIC Notícias
 - CNN Portugal
+- CNN Brasil
 - Euronews PT
 - ARTV
 - RTP Memória
@@ -46,6 +47,9 @@ It's not easy for Portuguese speakers living abroad stay in touch with their cul
 - RTP Internacional
 - TVI Internacional
 - Porto Canal
+- V+ TVI
+- TVI Ficção
+- TVI Reality
 - Euronews EN
 - Euronews ES
 - Euronews IT
