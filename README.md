@@ -107,12 +107,11 @@ It's not easy for Portuguese speakers living abroad stay in touch with their cul
 
 ## 🧭 Getting started
 
-All you need to get started is to configure your favorite IPTV player with the M3U link. You don't need to configure the EPG link in most players, because they'll get it automatically from the M3U playlist.
+To get started, simply set up your preferred IPTV player using the M3U link. You do not need to configure the EPG link, as it will be automatically extracted from the M3U playlist.
 
-### 🔗 Links to use in your IPTV player
+### 🔗 Link to use in your IPTV player
 
 - **M3U**: <https://m3upt.com/iptv>
-- **EPG**: <https://m3upt.com/epg>
 
 ---
 
