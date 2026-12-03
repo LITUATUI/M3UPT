@@ -125,9 +125,9 @@ Para ter uma melhor experiência recomendo o uso de um dos seguintes leitores de
 
 ### Tiviate
 
-Este leitor de IPTV com menos de 10 MB é simples, leve e rápido. O meu favorito para Android.
-
 ![Tiviate screenshot](/images/Tiviate.avif "Tiviate screenshot")
+
+Este leitor de IPTV com menos de 10 MB é simples, leve e rápido. O meu favorito para Android.
 
 - **🔽Downloader**: 5556077
 
@@ -137,9 +137,9 @@ Este leitor de IPTV com menos de 10 MB é simples, leve e rápido. O meu favorit
 
 ### StreamVault
 
-Este leitor de IPTV é bastante completo.
-
 ![StreamVault screenshot](/images/StreamVault.avif "StreamVault screenshot")
+
+Este leitor de IPTV é bastante completo.
 
 - **🔽Downloader**: 6443624
 
@@ -149,9 +149,9 @@ Este leitor de IPTV é bastante completo.
 
 ### VesperTV
 
-Este leitor de IPTV também é bastante completo.
-
 ![VesperTV screenshot](/images/VesperTV.avif "VesperTV screenshot")
+
+Este leitor de IPTV também é bastante completo.
 
 - **🔽Downloader**: 8689373
 
@@ -161,9 +161,9 @@ Este leitor de IPTV também é bastante completo.
 
 ### IPTVnator
 
-Este é o leitor recomendado para computadores GNU/Linux.
-
 ![IPTVnator screenshot](/images/IPTVnator-playlist.avif "IPTVnator screenshot")
+
+Este é o leitor recomendado para computadores GNU/Linux.
 
 - [Github](https://github.com/4gray/iptvnator)
 
@@ -171,9 +171,9 @@ Este é o leitor recomendado para computadores GNU/Linux.
 
 ### Kodi com addon PVR IPTV Simple Client
 
-Este é o leitor recomendado para as restantes plataformas.
-
 ![Kodi screenshot](/images/Kodi.avif "Kodi screenshot")
+
+Este é o leitor recomendado para as restantes plataformas.
 
 - [Github](https://github.com/xbmc/xbmc)
 

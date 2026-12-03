@@ -123,9 +123,9 @@ To get the best experience, I recommend to use one of the following IPTV players
 
 ### Tiviate
 
-This IPTV player with less than 10 MB is simple, light and fast. My favorite for Android.
-
 ![Tiviate screenshot](/images/Tiviate.avif "Tiviate screenshot")
+
+This IPTV player with less than 10 MB is simple, light and fast. My favorite for Android.
 
 - **🔽Downloader**: 5556077
 
@@ -135,9 +135,9 @@ This IPTV player with less than 10 MB is simple, light and fast. My favorite for
 
 ### StreamVault
 
-This is a very complete IPTV player.
-
 ![StreamVault screenshot](/images/StreamVault.avif "StreamVault screenshot")
+
+This is a very complete IPTV player.
 
 - **🔽Downloader**: 6443624
 
@@ -147,9 +147,9 @@ This is a very complete IPTV player.
 
 ### VesperTV
 
-This IPTV player is also very complete.
-
 ![VesperTV screenshot](/images/VesperTV.avif "VesperTV screenshot")
+
+This IPTV player is also very complete.
 
 - **🔽Downloader**: 8689373
 
@@ -159,9 +159,9 @@ This IPTV player is also very complete.
 
 ### IPTVnator
 
-This is the recommended player for GNU/Linux computers.
-
 ![IPTVnator screenshot](/images/IPTVnator-playlist.avif "IPTVnator screenshot")
+
+This is the recommended player for GNU/Linux computers.
 
 - [Github](https://github.com/4gray/iptvnator)
 
@@ -169,9 +169,9 @@ This is the recommended player for GNU/Linux computers.
 
 ### Kodi with PVR IPTV Simple Client addon
 
-This is the recommended player for the remaining platforms.
-
 ![Kodi screenshot](/images/Kodi.avif "Kodi screenshot")
+
+This is the recommended player for the remaining platforms.
 
 - [Github](https://github.com/xbmc/xbmc)
 
