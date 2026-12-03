@@ -161,7 +161,7 @@ Este leitor de IPTV também é bastante completo.
 
 ### IPTVnator
 
-![IPTVnator screenshot](/images/IPTVnator-playlist.avif "IPTVnator screenshot")
+![IPTVnator screenshot](/images/IPTVnator.avif "IPTVnator screenshot")
 
 Este é o leitor recomendado para computadores GNU/Linux.
 

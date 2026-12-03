@@ -159,7 +159,7 @@ This IPTV player is also very complete.
 
 ### IPTVnator
 
-![IPTVnator screenshot](/images/IPTVnator-playlist.avif "IPTVnator screenshot")
+![IPTVnator screenshot](/images/IPTVnator.avif "IPTVnator screenshot")
 
 This is the recommended player for GNU/Linux computers.
 
