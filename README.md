@@ -107,7 +107,7 @@ It's not easy for Portuguese speakers living abroad stay in touch with their cul
 
 ## 🧭 Getting started
 
-To get started, simply set up your preferred IPTV player using the M3U link. You do not need to configure the EPG link, as it will be automatically extracted from the M3U playlist.
+To get started, simply set up your preferred IPTV player using the M3U link. You don't need to configure the EPG link, as it will be automatically extracted from the M3U playlist.
 
 ### 🔗 Link to use in your IPTV player
 
@@ -129,7 +129,7 @@ This IPTV player with less than 10 MB is simple, light and fast. My favorite for
 
 - **🔽Downloader**: 5556077
 
-[Github](https://github.com/Amitk2108/tiviate)
+- [Github](https://github.com/Amitk2108/tiviate)
 
 ---
 
@@ -141,7 +141,7 @@ This is a very complete IPTV player.
 
 - **🔽Downloader**: 6443624
 
-[Github](https://github.com/Davidona/StreamVault-IPTV)
+- [Github](https://github.com/Davidona/StreamVault-IPTV)
 
 ---
 
@@ -153,7 +153,7 @@ This IPTV player is also very complete.
 
 - **🔽Downloader**: 8689373
 
-[Github](https://github.com/NoXqc/VesperTV)
+- [Github](https://github.com/NoXqc/VesperTV)
 
 ---
 
@@ -163,7 +163,7 @@ This is the recommended player for GNU/Linux computers.
 
 ![IPTVnator screenshot](/images/IPTVnator-playlist.avif "IPTVnator screenshot")
 
-[Github](https://github.com/4gray/iptvnator)
+- [Github](https://github.com/4gray/iptvnator)
 
 ---
 
@@ -173,7 +173,7 @@ This is the recommended player for the remaining platforms.
 
 ![Kodi screenshot](/images/Kodi.avif "Kodi screenshot")
 
-[Github](https://github.com/xbmc/xbmc)
+- [Github](https://github.com/xbmc/xbmc)
 
 ---
 

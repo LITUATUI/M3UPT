@@ -131,7 +131,7 @@ Este leitor de IPTV com menos de 10 MB é simples, leve e rápido. O meu favorit
 
 - **🔽Downloader**: 5556077
 
-[Github](https://github.com/Amitk2108/tiviate)
+- [Github](https://github.com/Amitk2108/tiviate)
 
 ---
 
@@ -143,7 +143,7 @@ Este leitor de IPTV é bastante completo.
 
 - **🔽Downloader**: 6443624
 
-[Github](https://github.com/Davidona/StreamVault-IPTV)
+- [Github](https://github.com/Davidona/StreamVault-IPTV)
 
 ---
 
@@ -155,7 +155,7 @@ Este leitor de IPTV também é bastante completo.
 
 - **🔽Downloader**: 8689373
 
-[Github](https://github.com/NoXqc/VesperTV)
+- [Github](https://github.com/NoXqc/VesperTV)
 
 ---
 
@@ -165,7 +165,7 @@ Este é o leitor recomendado para computadores GNU/Linux.
 
 ![IPTVnator screenshot](/images/IPTVnator-playlist.avif "IPTVnator screenshot")
 
-[Github](https://github.com/4gray/iptvnator)
+- [Github](https://github.com/4gray/iptvnator)
 
 ---
 
@@ -175,7 +175,7 @@ Este é o leitor recomendado para as restantes plataformas.
 
 ![Kodi screenshot](/images/Kodi.avif "Kodi screenshot")
 
-[Github](https://github.com/xbmc/xbmc)
+- [Github](https://github.com/xbmc/xbmc)
 
 ---
 
