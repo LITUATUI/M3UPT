@@ -109,12 +109,11 @@ Não é fácil para falantes de português a viver no estrangeiro manter contact
 
 ## 🧭 Começar
 
-Tudo o que precisa para começar é configurar o seu leitor de IPTV favorito com o endereço da lista M3U. Não terá de configurar o endereço do EPG na maior parte dos leitores, porque ele será automaticamente extraído da própria lista M3U.
+Tudo o que precisa para começar é configurar o seu leitor de IPTV favorito com o endereço da lista M3U. Não terá de configurar o endereço do EPG, porque ele será automaticamente extraído da própria lista M3U.
 
-### 🔗 Links para usar no seu leitor de IPTV
+### 🔗 Link para usar no seu leitor de IPTV
 
 - **M3U**: <https://m3upt.com/iptv>
-- **EPG**: <https://m3upt.com/epg> 
 
 ---
 
@@ -124,128 +123,65 @@ Para ter uma melhor experiência recomendo o uso de um dos seguintes leitores de
 
 ---
 
-### 🏆 OTT TV ou OTT Navigator IPTV (clones)
+### Tiviate
 
-Este leitor de IPTV é o mais completo e abre streams encriptados com DRM.
+Este leitor de IPTV com menos de 10 MB é simples, leve e rápido. O meu favorito para Android.
 
-![OTT Navigator IPTV screenshot](/images/OTT-Navigator-IPTV-M3UPT-playlist.avif "OTT Navigator IPTV screenshot")
+![Tiviate screenshot](/images/Tiviate.avif "Tiviate screenshot")
 
-**Configurações recomendadas:**
+- **🔽Downloader**: 5556077
 
-- Restaure este backup: rXm2Fa (senha: 12345)
-
-Para aplicar o código de backup, siga os seguintes passos após instalar a aplicação OTT Navigator IPTV:
-
-Configurações > Configurações adicionais > Backup e Restauração > Restaurar um backup de configuração feito anteriormente > inserir código > Restaurar posição (Todos) > inserir senha > reiniciar aplicação
-
-[Google Play](https://play.google.com/store/apps/details?id=appnovatica.tv)
+[Github](https://github.com/Amitk2108/tiviate)
 
 ---
 
-### 🥇 Sparkle TV
+### StreamVault
 
-Este leitor de IPTV também abre streams encriptados com DRM.
+Este leitor de IPTV é bastante completo.
 
-![Sparkle TV screenshot](/images/Sparkle_TV.avif "Sparkle TV screenshot")
+![StreamVault screenshot](/images/StreamVault.avif "StreamVault screenshot")
 
-**Configurações recomendadas:**
+- **🔽Downloader**: 6443624
 
-Configurações - Fontes - Tempo entre a sincronização - 3 horas
-
-[Google Play](https://play.google.com/store/apps/details?id=se.hedekonsult.sparkle)
+[Github](https://github.com/Davidona/StreamVault-IPTV)
 
 ---
 
-### 🥇 TiviMate
+### VesperTV
 
-Este leitor de IPTV também abre streams encriptados com DRM.
+Este leitor de IPTV também é bastante completo.
 
-![TiviMate screenshot](/images/TiviMate.avif "TiviMate screenshot")
+![VesperTV screenshot](/images/VesperTV.avif "VesperTV screenshot")
 
-**Configurações recomendadas:**
+- **🔽Downloader**: 8689373
 
-Configurações - Playlists - M3UPT - Intervalo de actualização, horas - 2
-
-[Google Play](https://play.google.com/store/apps/details?id=ar.tvplayer.tv)
+[Github](https://github.com/NoXqc/VesperTV)
 
 ---
 
-### 🥇 M3U IPTV
-
-Este leitor de IPTV simples também abre streams encriptados com DRM. Excelente experiência em dispositivos móveis.
-
-![M3U IPTV screenshot](/images/M3U_IPTV.avif "M3U IPTV screenshot")
-
-[Download](https://m3u-ip.tv/)
-
----
-
-### 🥈 ProgTV
-
-Este é um bom leitor para Android, mas não abre streams encriptados com DRM. Curiosamente, este leitor consegue contornar o bloqueio geográfico dos canais SIC.
-
-![ProgTV screenshot](/images/ProgTV-M3UPT-playlist.avif "ProgTV screenshot")
-
-**Configurações recomendadas:**
-
-- Opções - Opções de reprodução - Motor: ProgDVB Engine
-
-[Google Play](https://play.google.com/store/apps/details?id=com.progdvb.progtva) 
-
----
-
-### 🥉 Perfect Player (descontinuado)
-
-Este é outro bom leitor para Android, mas não abre streams encriptados com DRM.
-
-![Perfect Player screenshot](/images/Perfect-Player-M3UPT-playlist.avif "Perfect Player screenshot")
-
-**Configurações recomendadas:**
-
-- GUI - Mostrar grupos de canais como pastas ✅
-- Reprodução - Descodificador: Hardware
-- Reprodução - User-Agent: IE
-
-[🔑 Downloader](https://play.google.com/store/apps/details?id=com.esaba.downloader): 7609389
-
----
-
-### 🥇 Yuki-IPTV
+### IPTVnator
 
 Este é o leitor recomendado para computadores GNU/Linux.
 
-![Yuki-IPTV screenshot](/images/Yuki-IPTV-M3UPT-playlist.avif "Yuki-IPTV screenshot")
+![IPTVnator screenshot](/images/IPTVnator-playlist.avif "IPTVnator screenshot")
 
-**Configurações recomendadas:**
-
-- Main - Open previous channel on startup ✅
-- Video - Deinterlace ✅
-- Other - mpv options: --hwdec=auto --demuxer-lavf-o=cenc_decryption_key=a2226def4bc8f249de2daf36b7c12b1e
-- Debug - Automatic reconnection ✅
-
-[⬇️ Download]([⬇️ Download](https://github.com/itachi-re/yuki-iptv)
+[Github](https://github.com/4gray/iptvnator)
 
 ---
 
-### 🥇 Kodi com PVR IPTV Simple Client
+### Kodi com addon PVR IPTV Simple Client
 
 Este é o leitor recomendado para as restantes plataformas.
 
-![Kodi screenshot](/images/Kodi-M3UPT-playlist.avif "Kodi screenshot")
+![Kodi screenshot](/images/Kodi.avif "Kodi screenshot")
 
-**Configurações recomendadas:**
-
-- Deverá instalar o addon YouTube e configurar as suas legendas para pt-PT (Sem gerador automático).
-
-[⬇️ Download](https://kodi.tv/download/)
+[Github](https://github.com/xbmc/xbmc)
 
 ---
 
 ## 📓 Notas
 
-- Streams encriptados com DRM não abrem em alguns leitores.
 - Alguns canais só funcionam com IP Português, quem vive fora de Portugal terá de usar uma [VPN](https://m3upt.com/vpn).
-- Alguns streams só funcionam no Kodi com o addon YouTube instalado.
 
 ---
 

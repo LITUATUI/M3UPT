@@ -122,124 +122,65 @@ To get the best experience, I recommend to use one of the following IPTV players
 
 ---
 
-### 🏆 OTT TV or OTT Navigator (clones)
+### Tiviate
 
-This is the most complete IPTV player and opens DRM encrypted streams.
+This IPTV player with less than 10 MB is simple, light and fast. My favorite for Android.
 
-![OTT Navigator IPTV screenshot](/images/OTT-Navigator-IPTV-M3UPT-playlist.avif "OTT Navigator IPTV screenshot")
+![Tiviate screenshot](/images/Tiviate.avif "Tiviate screenshot")
 
-**Recommended settings:**
+- **🔽Downloader**: 5556077
 
-- Restore this backup: rXm2Fa (password: 12345)
-
-[Google Play](https://play.google.com/store/apps/details?id=appnovatica.tv)
+[Github](https://github.com/Amitk2108/tiviate)
 
 ---
 
-### 🥇 Sparkle TV
+### StreamVault
 
-This IPTV player also opens DRM encrypted streams.
+This is a very complete IPTV player.
 
-![Sparkle TV screenshot](/images/Sparkle_TV.avif "Sparkle TV screenshot")
+![StreamVault screenshot](/images/StreamVault.avif "StreamVault screenshot")
 
-**Recommended settings:**
+- **🔽Downloader**: 6443624
 
-Settings - Sources - Time between synchronization - 3 hours
-
-[Google Play](https://play.google.com/store/apps/details?id=se.hedekonsult.sparkle)
+[Github](https://github.com/Davidona/StreamVault-IPTV)
 
 ---
 
-### 🥇 TiviMate
+### VesperTV
 
-This IPTV player also opens DRM encrypted streams.
+This IPTV player is also very complete.
 
-![TiviMate screenshot](/images/TiviMate.avif "TiviMate screenshot")
+![VesperTV screenshot](/images/VesperTV.avif "VesperTV screenshot")
 
-**Recommended settings:**
+- **🔽Downloader**: 8689373
 
-Settings - Playlists - M3UPT - Update interval, hours - 2
-
-[Google Play](https://play.google.com/store/apps/details?id=ar.tvplayer.tv)
+[Github](https://github.com/NoXqc/VesperTV)
 
 ---
 
-### 🥇 M3U IPTV
-
-This simple IPTV player also opens DRM encrypted streams. Excellent experience on mobile devices.
-
-![M3U IPTV screenshot](/images/M3U_IPTV.avif "M3U IPTV screenshot")
-
-[Download](https://m3u-ip.tv/)
-
----
-
-### 🥈ProgTV
-
-This is a good player for Android, but doesn't open DRM encrypted streams. Curiously this player can bypass geo-blocking of SIC channels.
-
-![ProgTV screenshot](/images/ProgTV-M3UPT-playlist.avif "ProgTV screenshot")
-
-**Recommended settings:**
-
-- Options - Playback - Engine: ProgDVB Engine
-
-[Google Play](https://play.google.com/store/apps/details?id=com.progdvb.progtva) 
-
----
-
-### 🥉 Perfect Player (discontinued)
-
-This is another good player for Android, but doesn't open DRM encrypted streams.
-
-![Perfect Player screenshot](/images/Perfect-Player-M3UPT-playlist.avif "Perfect Player screenshot")
-
-**Recommended settings:**
-
-- GUI - Show channels groups as folders ✅
-- Playback - Decoder: Hardware
-- Playback - User-Agent: IE
-
-[🔑 Downloader](https://play.google.com/store/apps/details?id=com.esaba.downloader): 7609389
-
----
-
-### 🥇 Yuki-IPTV
+### IPTVnator
 
 This is the recommended player for GNU/Linux computers.
 
-![Yuki-IPTV screenshot](/images/Yuki-IPTV-M3UPT-playlist.avif "Yuki-IPTV screenshot")
+![IPTVnator screenshot](/images/IPTVnator-playlist.avif "IPTVnator screenshot")
 
-**Recommended settings:**
-
-- Main - Open previous channel on startup ✅
-- Video - Deinterlace ✅
-- Other - mpv options: --hwdec=auto --demuxer-lavf-o=cenc_decryption_key=a2226def4bc8f249de2daf36b7c12b1e
-- Debug - Automatic reconnection ✅
-
-[⬇️ Download](https://github.com/itachi-re/yuki-iptv)
+[Github](https://github.com/4gray/iptvnator)
 
 ---
 
-### 🥇 Kodi with PVR IPTV Simple Client
+### Kodi with PVR IPTV Simple Client addon
 
 This is the recommended player for the remaining platforms.
 
-![Kodi screenshot](/images/Kodi-M3UPT-playlist.avif "Kodi screenshot")
+![Kodi screenshot](/images/Kodi.avif "Kodi screenshot")
 
-**Recommended settings:**
-
-- You should install YouTube addon and configure its subtitles to pt-PT (No auto-generated).
-
-[⬇️ Download](https://kodi.tv/download/)
+[Github](https://github.com/xbmc/xbmc)
 
 ---
 
 ## 📓 Notes
 
-- DRM encrypted streams don't open in some players.
 - Some channels only work with Portuguese IP, you need to use a [VPN](https://m3upt.com/vpn) if you live outside Portugal.
-- Some streams only work in Kodi with YouTube addon installed.
 
 ---
 
