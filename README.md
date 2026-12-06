@@ -137,6 +137,18 @@ This IPTV player with less than 10 MB is simple, light and fast. My favorite for
 
 ---
 
+### Channelbox
+
+![Channelbox screenshot](/images/Channelbox.avif "Channelbox screenshot")
+
+With less than 9 MB this IPTV player is also simple, light and fast.
+
+- **🔽Downloader**: 5502923
+
+- [Github](https://github.com/Axon07/Channelbox)
+
+---
+
 ### StreamVault
 
 ![StreamVault screenshot](/images/StreamVault.avif "StreamVault screenshot")

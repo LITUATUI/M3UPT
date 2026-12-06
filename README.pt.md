@@ -139,6 +139,18 @@ Este leitor de IPTV com menos de 10 MB é simples, leve e rápido. O meu favorit
 
 ---
 
+### Channelbox
+
+![Channelbox screenshot](/images/Channelbox.avif "Channelbox screenshot")
+
+Com menos de 9 MB este leitor de IPTV também é simples, leve e rápido.
+
+- **🔽Downloader**: 5502923
+
+- [Github](https://github.com/Axon07/Channelbox)
+
+---
+
 ### StreamVault
 
 ![StreamVault screenshot](/images/StreamVault.avif "StreamVault screenshot")
