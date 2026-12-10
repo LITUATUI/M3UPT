@@ -155,7 +155,7 @@ Com menos de 9 MB este leitor de IPTV também é simples, leve e rápido.
 
 ![Nuvio+IPTV screenshot](/images/Nuvio+IPTV.avif "Nuvio+IPTV screenshot")
 
-Este fork do Nuvio integra TV ao vivo.
+Esta derivação do Nuvio integra televisão em directo.
 
 - [Github](https://github.com/homelessbrian/NuvioPlusIPTV)
 
