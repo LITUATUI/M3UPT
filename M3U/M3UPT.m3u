@@ -307,43 +307,52 @@ https://575b7833.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheH
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="Telesur.ve" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Telesur.ve.png",teleSUR English
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
+#EXTVLCOPT:http-origin=https://mbliveec.telesur.ultrabase.net
+#EXTVLCOPT:http-referrer=https://mbliveec.telesur.ultrabase.net/
 https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="HispanTV.ir" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/HispanTV.ir.png",HispanTV
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
-#EXTVLCOPT:http-origin=https://odysee.com/
+#EXTVLCOPT:http-origin=https://odysee.com
 #EXTVLCOPT:http-referrer=https://odysee.com/
-#https://live.presstv.ir/hls/hispantv.m3u8
-#https://live.presstv.co.uk/hls/hispantv.m3u8
-#https://cloud.odysee.live/content/df0a443c1e8e53babc41fede14548c9b5fd1a6d2/master.m3u8
 https://cloud.odysee.live/content/df0a443c1e8e53babc41fede14548c9b5fd1a6d2/live.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="PressTV.ir" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/PressTV.ir.png",Press TV
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
-#EXTVLCOPT:http-origin=https://odysee.com/
-#EXTVLCOPT:http-referrer=https://odysee.com/
-#https://live.presstv.ir/hls/presstv.m3u8
-#https://live.presstv.co.uk/hls/presstv.m3u8
-#https://cloud.odysee.live/content/26bcbcc342a5b143578f27dbfaf000201f06e417/master.m3u8
-https://cloud.odysee.live/content/26bcbcc342a5b143578f27dbfaf000201f06e417/live.m3u8
+#EXTVLCOPT:http-origin=https://www.presstv.co.uk
+#EXTVLCOPT:http-referrer=https://www.presstv.co.uk/
+https://live.presstv.co.uk/hls/presstv.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="FreeSpeechTV.us" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/FreeSpeechTV.us.png",Free Speech TV
 https://edge.fstv-live-linear-channel.top.comcast.net/Content/HLS_HLSv3/Live/channel(b168a609-19c1-2203-ae1d-6b9726f05e67)/index.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="RT.ru" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RT.ru.png",RT News
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
+#EXTVLCOPT:http-origin=https://esrt.space
+#EXTVLCOPT:http-referrer=https://esrt.space/
 https://rumble.com/live-hls-dvr/K1qPNn6FJUg/playlist.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="RTenEspanol.ru" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RT.ru.png",RT en español
 https://rt-esp.rttv.com/dvr/rtesp/playlist.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="RTFrance.fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/RT-France-logo.svg/960px-RT-France-logo.svg.png",RT en français
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
+#EXTVLCOPT:http-origin=https://rtfrance.tv
+#EXTVLCOPT:http-referrer=https://rtfrance.tv/
 https://rt-fra.rttv.com/dvr/rtfrance/playlist.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="CGTN.cn" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.cn.png",CGTN
-https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
+#EXTVLCOPT:http-origin=https://www.cgtn.com
+#EXTVLCOPT:http-referrer=https://www.cgtn.com/
+https://english-livebkali.cgtn.com/live/encgtn.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="CGTNEspanol.cn" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTNEspanol.cn.png",CGTN Español
-https://global.cgtn.cicc.media.caton.cloud/master/cgtn-espanol.m3u8
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
+#EXTVLCOPT:http-origin=https://espanol.cgtn.com
+#EXTVLCOPT:http-referrer=https://espanol.cgtn.com/
+https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="CGTNFrancais.cn" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTNFrancais.cn.png",CGTN Français
 https://amg01314-cgtn-amg01314c2-rakuten-us-1319.playouts.now.amagi.tv/cgtn-fr-rakuten/playlist.m3u8
@@ -1989,8 +1998,8 @@ https://streaming-vod.rtp.pt/hls/nas2.share,/pt/h264/512x384/p13613/p13613_1_202
 
 # New DRM implementation test for IPTV app devs - https://github.com/xbmc/inputstream.adaptive/wiki/Integration-DRM
 #
-# DRM OK: Sintonia - VesperTV - Kodi (v22)
-# DRM Legacy OK: Sintonia - Tiviate - Channelbox - StreamVault - VesperTV - OTT Navigator - IPTVnator - Kodi (v21.3)
+# DRM OK: Sintonia - VesperTV - Sparkle TV - Kodi (v22)
+# DRM Legacy OK: Sintonia - Tiviate - Channelbox - StreamVault - VesperTV - OTT Navigator - Sparkle TV - IPTVnator - Kodi (v21.3)
 #
 
 #EXTINF:-1 group-title="DRM test" tvg-id="RTP1.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTP1.pt.png",RTP 1 (DRM)
