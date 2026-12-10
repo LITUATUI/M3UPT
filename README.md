@@ -149,6 +149,16 @@ With less than 9 MB this IPTV player is also simple, light and fast.
 
 ---
 
+### Nuvio+IPTV
+
+![Nuvio+IPTV screenshot](/images/Nuvio+IPTV.avif "Nuvio+IPTV screenshot")
+
+Esta derivação do Nuvio integra televisão em directo.
+
+- [Github](https://github.com/homelessbrian/NuvioPlusIPTV)
+
+---
+
 ### StreamVault
 
 ![StreamVault screenshot](/images/StreamVault.avif "StreamVault screenshot")
