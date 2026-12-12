@@ -1591,7 +1591,13 @@ https://video-auth1.iol.pt/beachcam/murtosa/playlist.m3u8
 
 # Eixo do Mal
 
-#EXTINF:-1 media="true" group-title="Eixo do Mal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Eixo_do_Mal.png",Eixo do Mal S06E269 - 3/12/2026
+#EXTINF:-1 media="true" group-title="Eixo do Mal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Eixo_do_Mal.png",Eixo do Mal S06E271 - 10/12/2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|6d5c003d6d82a78d9b0d38daedcb6be2:a3880db8e64f8bc94d9921a72c656582
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_yr0vx91u/v/1/ev/7/flavorId/1_,igjjt8n5,u53yiudx,77gpype0,6w31lbtf,d05gkc1v,lixzxalx,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+
+#EXTINF:-1 media="true" group-title="Eixo do Mal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Eixo_do_Mal.png",Eixo do Mal S06E270 - 3/12/2026
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
 #EXTVLCOPT:http-referrer=https://opto.sic.pt/
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|dc78992f529ef533b63045b77abf254a:962844021d2ddce1250f7fee4b33ea36
