@@ -2004,9 +2004,8 @@ https://streaming-vod.rtp.pt/hls/nas2.share,/pt/h264/512x384/p13613/p13613_1_202
 
 # New DRM implementation test for IPTV app devs - https://github.com/xbmc/inputstream.adaptive/wiki/Integration-DRM
 #
-# DRM OK: Nuvio+IPTV - Sintonia - VesperTV - Sparkle TV - Kodi (v22)
-# DRM Legacy OK: Nuvio+IPTV - Sintonia - Tiviate - Channelbox - StreamVault - VesperTV - OTT Navigator - Sparkle TV - IPTVnator - Kodi (v21.3)
-#
+# DRM OK: Nuvio+IPTV - Sintonia - VesperTV - Sparkle TV - iMPlayer - Kodi (v22)
+# DRM Legacy OK: Nuvio+IPTV - Sintonia - Tiviate - Channelbox - StreamVault - VesperTV - OTT Navigator - Sparkle TV - iMPlayer - IPTVnator - Kodi (v21.3)
 
 #EXTINF:-1 group-title="DRM test" tvg-id="RTP1.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTP1.pt.png",RTP 1 (DRM)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
