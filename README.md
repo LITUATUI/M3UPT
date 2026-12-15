@@ -207,12 +207,12 @@ This is the recommended player for the remaining platforms.
 
 These IPTV players also support the [new directives to decode DRM](https://github.com/xbmc/inputstream.adaptive/wiki/Integration-DRM) and for this reason, play the RTP 1, RTP 2 and SIC TV stations.
 
-In VortixTV's case, it doesn't integrate the recommended top list only because it's for an operative system I don't use and can't test, as for the rest, the reason is because they are closed-source software.
-
 - [VortixTV](https://github.com/Rusty24h/VortixTV): open-source app for Samsung Tizen OS
 - [OTT Navigator](https://faq.ott-nav.com/): closed-source app for Android OS
 - [Sparkle TV](https://www.sparkleplayer.com/): closed-source app for Android OS
 - [iMPlayer](https://implayer.tv/): closed-source app for Android OS
+
+In VortixTV's case, it doesn't integrate the recommended top list only because it's for an operative system I don't use and can't test, as for the rest, the reason is because they are closed-source software.
 
 ---
 
