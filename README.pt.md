@@ -133,7 +133,7 @@ Para ter uma melhor experiência recomendo o uso de um dos seguintes leitores de
 
 Este leitor de IPTV com menos de 10 MB é simples, leve e rápido. O meu favorito para Android.
 
-- **🔽Downloader**: 5556077
+- 🔽Downloader: 5556077
 
 - [Github](https://github.com/Amitk2108/tiviate)
 
@@ -145,7 +145,7 @@ Este leitor de IPTV com menos de 10 MB é simples, leve e rápido. O meu favorit
 
 Com menos de 9 MB este leitor de IPTV também é simples, leve e rápido.
 
-- **🔽Downloader**: 5502923
+- 🔽Downloader: 5502923
 
 - [Github](https://github.com/Axon07/Channelbox)
 
@@ -167,7 +167,7 @@ Esta derivação do Nuvio integra televisão em directo.
 
 Este leitor de IPTV é bastante completo.
 
-- **🔽Downloader**: 6443624
+- 🔽Downloader: 6443624
 
 - [Github](https://github.com/Davidona/StreamVault-IPTV)
 
@@ -179,7 +179,7 @@ Este leitor de IPTV é bastante completo.
 
 Este leitor de IPTV também é bastante completo.
 
-- **🔽Downloader**: 8689373
+- 🔽Downloader: 8689373
 
 - [Github](https://github.com/NoXqc/VesperTV)
 
@@ -202,6 +202,14 @@ Este é o leitor recomendado para computadores GNU/Linux.
 Este é o leitor recomendado para as restantes plataformas.
 
 - [Github](https://github.com/xbmc/xbmc)
+
+---
+
+### Menções honrosas
+
+- [VortixTV](https://github.com/Rusty24h/VortixTV): app de código aberto para Samsung Tizen OS
+- [Sparkle TV](https://www.sparkleplayer.com/): app de código fechado para Android OS
+- [iMPlayer](https://implayer.tv/): app de código fechado para Android OS
 
 ---
 

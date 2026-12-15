@@ -131,7 +131,7 @@ To get the best experience, I recommend to use one of the following IPTV players
 
 This IPTV player with less than 10 MB is simple, light and fast. My favorite for Android.
 
-- **🔽Downloader**: 5556077
+- 🔽Downloader: 5556077
 
 - [Github](https://github.com/Amitk2108/tiviate)
 
@@ -143,7 +143,7 @@ This IPTV player with less than 10 MB is simple, light and fast. My favorite for
 
 With less than 9 MB this IPTV player is also simple, light and fast.
 
-- **🔽Downloader**: 5502923
+- 🔽Downloader: 5502923
 
 - [Github](https://github.com/Axon07/Channelbox)
 
@@ -165,7 +165,7 @@ This Nuvio fork integrates live TV.
 
 This is a very complete IPTV player.
 
-- **🔽Downloader**: 6443624
+- 🔽Downloader: 6443624
 
 - [Github](https://github.com/Davidona/StreamVault-IPTV)
 
@@ -177,7 +177,7 @@ This is a very complete IPTV player.
 
 This IPTV player is also very complete.
 
-- **🔽Downloader**: 8689373
+- 🔽Downloader: 8689373
 
 - [Github](https://github.com/NoXqc/VesperTV)
 
@@ -200,6 +200,14 @@ This is the recommended player for GNU/Linux computers.
 This is the recommended player for the remaining platforms.
 
 - [Github](https://github.com/xbmc/xbmc)
+
+---
+
+### Honorable mentions
+
+- [VortixTV](https://github.com/Rusty24h/VortixTV): open-source app for Samsung Tizen OS
+- [Sparkle TV](https://www.sparkleplayer.com/): closed-source app for Android OS
+- [iMPlayer](https://implayer.tv/): closed-source app for Android OS
 
 ---
 
