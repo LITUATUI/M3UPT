@@ -165,7 +165,7 @@ Esta derivação do Nuvio integra televisão em directo.
 
 ![StreamVault screenshot](/images/StreamVault.avif "StreamVault screenshot")
 
-Este leitor de IPTV é bastante completo.
+Este leitor de IPTV é bastante completo com suporte para servidores Jellyfin e addons do Stremio.
 
 - 🔽Downloader: 6443624
 

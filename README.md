@@ -163,7 +163,7 @@ This Nuvio fork integrates live TV.
 
 ![StreamVault screenshot](/images/StreamVault.avif "StreamVault screenshot")
 
-This is a very complete IPTV player.
+This is a very complete IPTV player with support for Jellyfin servers and Stremio addons.
 
 - 🔽Downloader: 6443624
 
