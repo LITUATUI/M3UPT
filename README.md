@@ -183,6 +183,18 @@ This IPTV player is also very complete.
 
 ---
 
+### OwnTV
+
+![OwnTV screenshot](/images/OwnTV.avif "OwnTV screenshot")
+
+Another very complete IPTV player.
+
+- 🔽Downloader: 4308278
+
+- [Github](https://github.com/ahXN00/OwnTV)
+
+---
+
 ### IPTVnator
 
 ![IPTVnator screenshot](/images/IPTVnator.avif "IPTVnator screenshot")

@@ -185,6 +185,18 @@ Este leitor de IPTV também é bastante completo.
 
 ---
 
+### OwnTV
+
+![OwnTV screenshot](/images/OwnTV.avif "OwnTV screenshot")
+
+Outro leitor de IPTV bastante completo.
+
+- 🔽Downloader: 4308278
+
+- [Github](https://github.com/ahXN00/OwnTV)
+
+---
+
 ### IPTVnator
 
 ![IPTVnator screenshot](/images/IPTVnator.avif "IPTVnator screenshot")
