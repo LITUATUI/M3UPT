@@ -183,6 +183,18 @@ This IPTV player is also very complete. Supports Jellyfin servers and Stremio ad
 
 ---
 
+### TiviBro
+
+![TiviBro screenshot](/images/TiviBro.avif "TiviBro screenshot")
+
+This is the recommended IPTV player for WebOS (LG), but also supports Android TV.
+
+- 🔽Downloader: 4496169
+
+- [Github](https://github.com/ohmybahgosh/TiviBro)
+
+---
+
 ### OwnTV
 
 ![OwnTV screenshot](/images/OwnTV.avif "OwnTV screenshot")
