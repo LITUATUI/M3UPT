@@ -175,7 +175,7 @@ This is a very complete IPTV player.
 
 ![VesperTV screenshot](/images/VesperTV.avif "VesperTV screenshot")
 
-This IPTV player is also very complete.
+This IPTV player is also very complete. Supports Jellyfin servers and Stremio addons.
 
 - 🔽Downloader: 8689373
 

@@ -177,7 +177,7 @@ Este leitor de IPTV é bastante completo.
 
 ![VesperTV screenshot](/images/VesperTV.avif "VesperTV screenshot")
 
-Este leitor de IPTV também é bastante completo.
+Este leitor de IPTV também é bastante completo. Suporta servidores Jellyfin e addons do Stremio.
 
 - 🔽Downloader: 8689373
 
