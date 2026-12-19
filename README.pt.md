@@ -157,7 +157,21 @@ Com menos de 9 MB este leitor de IPTV também é simples, leve e rápido.
 
 Esta derivação do Nuvio integra televisão em directo.
 
+- 🔽Downloader: 6532491
+
 - [Github](https://github.com/homelessbrian/NuvioPlusIPTV)
+
+---
+
+### Nuvio One
+
+![Nuvio One screenshot](/images/Nuvio_One.avif "Nuvio One screenshot")
+
+Esta derivação do Nuvio também integra televisão em directo.
+
+- 🔽Downloader: 4137716
+
+- [Github](https://github.com/zoga2o3-ops/Nuvio-One)
 
 ---
 

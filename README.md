@@ -155,7 +155,21 @@ With less than 9 MB this IPTV player is also simple, light and fast.
 
 This Nuvio fork integrates live TV.
 
+- 🔽Downloader: 6532491
+
 - [Github](https://github.com/homelessbrian/NuvioPlusIPTV)
+
+---
+
+### Nuvio One
+
+![Nuvio One screenshot](/images/Nuvio_One.avif "Nuvio One screenshot")
+
+This Nuvio fork also integrates live TV.
+
+- 🔽Downloader: 4137716
+
+- [Github](https://github.com/zoga2o3-ops/Nuvio-One)
 
 ---
 
