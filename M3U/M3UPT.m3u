@@ -753,10 +753,6 @@ https://dy4isoelz3s0x.cloudfront.net/0_hd.m3u8
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
 
-#EXTINF:-1 group-title="TV" tvg-id="beINSPORTSXTRAenEspanol.us" tvg-logo="https://i.imgur.com/V562tpO.png",beIN Sports Xtra en Español
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-https://bein-esp-xumo.amagi.tv/playlist.m3u8
-
 #EXTINF:-1 group-title="TV" tvg-id="beINSPORTSXTRA.us" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/beINSPORTSXTRA.us.png",beIN Sports Xtra
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://d9ssxzmclhfo4.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t7en7ol3kq3sp/f881b29a-280a-4416-be20-40db0fcc0f07/3.m3u8
@@ -2201,6 +2197,10 @@ https://cdn-euronews.akamaized.net/live/eds/euronews-pt/25040/index.m3u8
 #EXTINF:-1 group-title="Fallback" tvg-id="EuronewsPortuguese.fr" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/EuronewsPortuguese.fr.png",Euronews PT
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8
+
+#EXTINF:-1 group-title="TV" tvg-id="beINSPORTSXTRAenEspanol.us" tvg-logo="https://i.imgur.com/V562tpO.png",beIN Sports Xtra en Español
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+https://bein-esp-xumo.amagi.tv/playlist.m3u8
 
 
 # New DRM implementation test for IPTV app devs - https://github.com/xbmc/inputstream.adaptive/wiki/Integration-DRM
