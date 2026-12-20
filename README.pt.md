@@ -203,7 +203,7 @@ Este leitor de IPTV também é bastante completo. Suporta servidores Jellyfin e 
 
 ![TiviBro screenshot](/images/TiviBro.avif "TiviBro screenshot")
 
-Este é o leitor de IPTV recomendado para WebOS (LG), mas também pode ser instalado em Android TV.
+Este é o leitor de IPTV recomendado para LG webOS, mas também pode ser instalado em Android TV.
 
 - 🔽Downloader: 4496169
 
