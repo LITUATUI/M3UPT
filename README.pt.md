@@ -251,6 +251,7 @@ Estes leitores de IPTV também suportam as [novas directivas para descodificar D
 - [OTT Navigator](https://faq.ott-nav.com/): app de código fechado para Android OS
 - [Sparkle TV](https://www.sparkleplayer.com/): app de código fechado para Android OS
 - [iMPlayer](https://implayer.tv/): app de código fechado para Android OS
+- [TiviMate](https://tivimate.com/): app de código fechado para Android OS
 
 No caso do VortixTV, só não está no topo da lista de recomendados porque é para um sistema operativo que não uso e não posso testar, quanto aos restantes leitores de IPTV é por serem de código fechado.
 

@@ -249,6 +249,7 @@ These IPTV players also support the [new directives to decode DRM](https://githu
 - [OTT Navigator](https://faq.ott-nav.com/): closed-source app for Android OS
 - [Sparkle TV](https://www.sparkleplayer.com/): closed-source app for Android OS
 - [iMPlayer](https://implayer.tv/): closed-source app for Android OS
+- [TiviMate](https://tivimate.com/): closed-source app for Android OS
 
 In VortixTV's case, it isn't at the top of the recommended list only because it's for an operative system I don't use and can't test, as for the rest, it's because they are closed-source software.
 
