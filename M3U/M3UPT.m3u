@@ -1764,9 +1764,9 @@ https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_sxr
 
 #EXTINF:-1 media="true" group-title="PCNELID" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/PCNELID.png",PCNELID S06E256 - 18/12/2026
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-origin=https://sicnoticias.pt
-#EXTVLCOPT:http-referrer=https://sicnoticias.pt/
-https://videos.impresa.pt/videos/hls/sicnot/2026/12/18/694dbfc2-8699-4e2b-ba9b-80b4cdc48448/video.m3u8
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|c36c8293bb71d0121fc6be9a58b47ccd:b28348bab784fcea5f8cbc2b3a03f967
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_3ndgicai/v/1/ev/7/flavorId/1_,43uwnzgt,731o6ee7,fbccve03,7sq2sa9k,pd2g8kz7,jfj67axq,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
 
 #EXTINF:-1 media="true" group-title="PCNELID" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/PCNELID.png",PCNELID S06E255 - 11/12/2026
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
