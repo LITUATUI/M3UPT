@@ -149,6 +149,18 @@ With less than 9 MB this IPTV player is also simple, light and fast.
 
 ---
 
+### OpenTV
+
+![OpenTV screenshot](/images/OpenTV.avif "OpenTV screenshot")
+
+With less than 12 MB this IPTV player is also simple, light and fast.
+
+- 🔽Downloader: 6398449
+
+- [Github](https://github.com/opentvproject/opentv)
+
+---
+
 ### Nuvio+IPTV
 
 ![Nuvio+IPTV screenshot](/images/Nuvio+IPTV.avif "Nuvio+IPTV screenshot")
