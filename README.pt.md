@@ -163,6 +163,18 @@ Com menos de 12 MB este leitor de IPTV também é simples, leve e rápido.
 
 ---
 
+### Patina
+
+![Patina screenshot](/images/Patina.avif "Patina screenshot")
+
+Leitor de IPTV completo com um interface agradável que funciona em múltiplos sistemas operativos.
+
+- 🔽Downloader: 8871993
+
+- [Github](https://github.com/teng-lin/patina-iptv)
+
+---
+
 ### Nuvio+IPTV
 
 ![Nuvio+IPTV screenshot](/images/Nuvio+IPTV.avif "Nuvio+IPTV screenshot")

@@ -161,6 +161,18 @@ With less than 12 MB this IPTV player is also simple, light and fast.
 
 ---
 
+### Patina
+
+![Patina screenshot](/images/Patina.avif "Patina screenshot")
+
+Complete IPTV player with a nice interface that works on multiple operating systems.
+
+- 🔽Downloader: 8871993
+
+- [Github](https://github.com/teng-lin/patina-iptv)
+
+---
+
 ### Nuvio+IPTV
 
 ![Nuvio+IPTV screenshot](/images/Nuvio+IPTV.avif "Nuvio+IPTV screenshot")
