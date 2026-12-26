@@ -173,6 +173,18 @@ Complete IPTV player with a nice interface that works on multiple operating syst
 
 ---
 
+### Lumora
+
+![Lumora screenshot](/images/Lumora.avif "Lumora screenshot")
+
+This IPTV player can be used with Android Auto (parked mode).
+
+- 🔽Downloader: 9528194
+
+- [Github](https://github.com/LumoraPlayer/Lumora)
+
+---
+
 ### Nuvio+IPTV
 
 ![Nuvio+IPTV screenshot](/images/Nuvio+IPTV.avif "Nuvio+IPTV screenshot")
