@@ -177,7 +177,7 @@ Leitor de IPTV completo com um interface agradável que funciona em múltiplos s
 
 ![Lumora screenshot](/images/Lumora.avif "Lumora screenshot")
 
-Este leitor de IPTV player pode ser usado no Android Auto (modo estacionado).
+Este leitor de IPTV pode ser usado no Android Auto (modo estacionado).
 
 - 🔽Downloader: 9528194
 
