@@ -173,6 +173,8 @@ Leitor de IPTV completo com um interface agradável que funciona em múltiplos s
 
 - [Github](https://github.com/teng-lin/patina-iptv)
 
+---
+
 ### Lumora
 
 ![Lumora screenshot](/images/Lumora.avif "Lumora screenshot")
