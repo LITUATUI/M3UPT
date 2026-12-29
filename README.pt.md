@@ -127,13 +127,13 @@ Para ter uma melhor experiência recomendo o uso de um dos seguintes leitores de
 
 ---
 
-### Tiviate
+### TVphile
 
-![Tiviate screenshot](/images/Tiviate.avif "Tiviate screenshot")
+![TVphile screenshot](/images/TVphile.avif "TVphile screenshot")
 
 Este leitor de IPTV com menos de 10 MB é simples, leve e rápido. O meu favorito para Android.
 
-- 🔽Downloader: 5556077
+- 🔽Downloader: 7705062
 
 - [Github](https://github.com/Amitk2108/tiviate)
 
