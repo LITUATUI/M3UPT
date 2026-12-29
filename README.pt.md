@@ -143,7 +143,7 @@ Este leitor de IPTV é simples, leve e rápido. O meu favorito para Android.
 
 ![Channelbox screenshot](/images/Channelbox.avif "Channelbox screenshot")
 
-Com menos de 9 MB este leitor de IPTV também é simples, leve e rápido.
+Outro leitor de IPTV simples, leve e rápido.
 
 - 🔽Downloader: 5502923
 
@@ -155,7 +155,7 @@ Com menos de 9 MB este leitor de IPTV também é simples, leve e rápido.
 
 ![OpenTV screenshot](/images/OpenTV.avif "OpenTV screenshot")
 
-Com menos de 12 MB este leitor de IPTV também é simples, leve e rápido.
+Este leitor de IPTV também é simples, leve e rápido.
 
 - 🔽Downloader: 6398449
 

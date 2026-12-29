@@ -141,7 +141,7 @@ This IPTV player is simple, light and fast. My favorite for Android.
 
 ![Channelbox screenshot](/images/Channelbox.avif "Channelbox screenshot")
 
-With less than 9 MB this IPTV player is also simple, light and fast.
+Another simple, light and fast IPTV player.
 
 - 🔽Downloader: 5502923
 
@@ -153,7 +153,7 @@ With less than 9 MB this IPTV player is also simple, light and fast.
 
 ![OpenTV screenshot](/images/OpenTV.avif "OpenTV screenshot")
 
-With less than 12 MB this IPTV player is also simple, light and fast.
+This IPTV player is also simple, light and fast.
 
 - 🔽Downloader: 6398449
 
