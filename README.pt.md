@@ -151,6 +151,18 @@ Outro leitor de IPTV simples, leve e rápido.
 
 ---
 
+### Tellycine
+
+![Tellycine screenshot](/images/Tellycine.avif "Tellycine screenshot")
+
+Um leitor de IPTV simples, leve e rápido para Android e LG webOS.
+
+- 🔽Downloader: 9883568
+
+- [Github](https://github.com/harborsyntax/tellycine)
+
+---
+
 ### OpenTV
 
 ![OpenTV screenshot](/images/OpenTV.avif "OpenTV screenshot")

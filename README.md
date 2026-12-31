@@ -149,6 +149,18 @@ Another simple, light and fast IPTV player.
 
 ---
 
+### Tellycine
+
+![Tellycine screenshot](/images/Tellycine.avif "Tellycine screenshot")
+
+A simple, light and fast IPTV player for Android and LG webOS.
+
+- 🔽Downloader: 9883568
+
+- [Github](https://github.com/harborsyntax/tellycine)
+
+---
+
 ### OpenTV
 
 ![OpenTV screenshot](/images/OpenTV.avif "OpenTV screenshot")
