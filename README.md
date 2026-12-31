@@ -279,7 +279,7 @@ This is the recommended player for the remaining platforms.
 
 ### Honorable mentions
 
-These IPTV players also support the [new directives to decode DRM](https://github.com/xbmc/inputstream.adaptive/wiki/Integration-DRM) and for this reason, play the RTP 1, RTP 2 and SIC TV stations.
+These IPTV players also support the [new directives to decode DRM](https://github.com/xbmc/inputstream.adaptive/wiki/Integration-DRM) and for this reason, play the DRM encrypted channels in this list.
 
 - [VortixTV](https://github.com/Rusty24h/VortixTV): open-source app for Samsung Tizen OS
 - [OTT Navigator](https://faq.ott-nav.com/): closed-source app for Android OS

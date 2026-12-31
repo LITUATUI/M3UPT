@@ -281,7 +281,7 @@ Este é o leitor recomendado para as restantes plataformas.
 
 ### Menções honrosas
 
-Estes leitores de IPTV também suportam as [novas directivas para descodificar DRM](https://github.com/xbmc/inputstream.adaptive/wiki/Integration-DRM) e por isso são capazes de abrir canais como RTP 1, RTP 2 e SIC. 
+Estes leitores de IPTV também suportam as [novas directivas para descodificar DRM](https://github.com/xbmc/inputstream.adaptive/wiki/Integration-DRM) e por isso são capazes de abrir os canais codificados com DRM nesta lista.
 
 - [VortixTV](https://github.com/Rusty24h/VortixTV): app de código aberto para Samsung Tizen OS
 - [OTT Navigator](https://faq.ott-nav.com/): app de código fechado para Android OS
