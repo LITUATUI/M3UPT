@@ -257,6 +257,18 @@ Another very complete IPTV player.
 
 ---
 
+### IPVIO Stream
+
+![IPVIO Stream screenshot](/images/IPVIO_Stream.avif "IPVIO Stream screenshot")
+
+A IPTV player with a lot of potential.
+
+- 🔽Downloader: 4200542
+
+- [Github](https://github.com/Emrodev/IPVIO-Stream)
+
+---
+
 ### IPTVnator
 
 ![IPTVnator screenshot](/images/IPTVnator.avif "IPTVnator screenshot")

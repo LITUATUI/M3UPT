@@ -257,6 +257,16 @@ Outro leitor de IPTV bastante completo.
 
 - [Github](https://github.com/ahXN00/OwnTV)
 
+### IPVIO Stream
+
+![IPVIO Stream screenshot](/images/IPVIO_Stream.avif "IPVIO Stream screenshot")
+
+Outro leitor de IPTV com muito potencial.
+
+- 🔽Downloader: 4200542
+
+- [Github](https://github.com/Emrodev/IPVIO-Stream)
+
 ---
 
 ### IPTVnator
