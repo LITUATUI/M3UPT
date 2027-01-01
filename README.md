@@ -131,7 +131,7 @@ To get the best experience, I recommend to use one of the following IPTV players
 
 This IPTV player is simple, light and fast. My favorite for Android.
 
-- 🔽Downloader: 7705062
+- 🔽Downloader/FreeSail: 7705062
 
 - [Github](https://github.com/Amitk2108/tiviate)
 
@@ -143,7 +143,7 @@ This IPTV player is simple, light and fast. My favorite for Android.
 
 Another simple, light and fast IPTV player.
 
-- 🔽Downloader: 5502923
+- 🔽Downloader/FreeSail: 5502923
 
 - [Github](https://github.com/Axon07/Channelbox)
 
@@ -155,7 +155,7 @@ Another simple, light and fast IPTV player.
 
 A simple, light and fast IPTV player for Android and LG webOS.
 
-- 🔽Downloader: 9883568
+- 🔽Downloader/FreeSail: 9883568
 
 - [Github](https://github.com/harborsyntax/tellycine)
 
@@ -167,7 +167,7 @@ A simple, light and fast IPTV player for Android and LG webOS.
 
 This IPTV player is also simple, light and fast.
 
-- 🔽Downloader: 6398449
+- 🔽Downloader/FreeSail: 6398449
 
 - [Github](https://github.com/opentvproject/opentv)
 
@@ -179,7 +179,7 @@ This IPTV player is also simple, light and fast.
 
 Complete IPTV player with a nice interface that works on multiple operating systems.
 
-- 🔽Downloader: 8871993
+- 🔽Downloader/FreeSail: 8871993
 
 - [Github](https://github.com/teng-lin/patina-iptv)
 
@@ -191,7 +191,7 @@ Complete IPTV player with a nice interface that works on multiple operating syst
 
 This IPTV player can be used with Android Auto (parked mode).
 
-- 🔽Downloader: 9528194
+- 🔽Downloader/FreeSail: 9528194
 
 - [Github](https://github.com/LumoraPlayer/Lumora)
 
@@ -203,7 +203,7 @@ This IPTV player can be used with Android Auto (parked mode).
 
 This Nuvio fork integrates live TV.
 
-- 🔽Downloader: 6532491
+- 🔽Downloader/FreeSail: 6532491
 
 - [Github](https://github.com/homelessbrian/NuvioPlusIPTV)
 
@@ -215,7 +215,7 @@ This Nuvio fork integrates live TV.
 
 This Nuvio fork also integrates live TV.
 
-- 🔽Downloader: 4137716
+- 🔽Downloader/FreeSail: 4137716
 
 - [Github](https://github.com/zoga2o3-ops/Nuvio-One)
 
@@ -227,7 +227,7 @@ This Nuvio fork also integrates live TV.
 
 This is a very complete IPTV player with support for Jellyfin servers and Stremio addons.
 
-- 🔽Downloader: 6443624
+- 🔽Downloader/FreeSail: 6443624
 
 - [Github](https://github.com/Davidona/StreamVault-IPTV)
 
@@ -239,7 +239,7 @@ This is a very complete IPTV player with support for Jellyfin servers and Stremi
 
 This IPTV player is also very complete. Supports Jellyfin servers and Stremio addons.
 
-- 🔽Downloader: 8689373
+- 🔽Downloader/FreeSail: 8689373
 
 - [Github](https://github.com/NoXqc/VesperTV)
 
@@ -251,7 +251,7 @@ This IPTV player is also very complete. Supports Jellyfin servers and Stremio ad
 
 This is the recommended IPTV player for LG webOS, but also supports Android TV.
 
-- 🔽Downloader: 4496169
+- 🔽Downloader/FreeSail: 4496169
 
 - [Github](https://github.com/ohmybahgosh/TiviBro)
 
@@ -263,7 +263,7 @@ This is the recommended IPTV player for LG webOS, but also supports Android TV.
 
 Another very complete IPTV player.
 
-- 🔽Downloader: 4308278
+- 🔽Downloader/FreeSail: 4308278
 
 - [Github](https://github.com/ahXN00/OwnTV)
 
@@ -275,7 +275,7 @@ Another very complete IPTV player.
 
 A IPTV player with a lot of potential.
 
-- 🔽Downloader: 4200542
+- 🔽Downloader/FreeSail: 4200542
 
 - [Github](https://github.com/Emrodev/IPVIO-Stream)
 

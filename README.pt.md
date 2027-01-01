@@ -133,7 +133,7 @@ Para ter uma melhor experiência recomendo o uso de um dos seguintes leitores de
 
 Este leitor de IPTV é simples, leve e rápido. O meu favorito para Android.
 
-- 🔽Downloader: 7705062
+- 🔽Downloader/FreeSail: 7705062
 
 - [Github](https://github.com/Amitk2108/tiviate)
 
@@ -145,7 +145,7 @@ Este leitor de IPTV é simples, leve e rápido. O meu favorito para Android.
 
 Outro leitor de IPTV simples, leve e rápido.
 
-- 🔽Downloader: 5502923
+- 🔽Downloader/FreeSail: 5502923
 
 - [Github](https://github.com/Axon07/Channelbox)
 
@@ -157,7 +157,7 @@ Outro leitor de IPTV simples, leve e rápido.
 
 Um leitor de IPTV simples, leve e rápido para Android e LG webOS.
 
-- 🔽Downloader: 9883568
+- 🔽Downloader/FreeSail: 9883568
 
 - [Github](https://github.com/harborsyntax/tellycine)
 
@@ -169,7 +169,7 @@ Um leitor de IPTV simples, leve e rápido para Android e LG webOS.
 
 Este leitor de IPTV também é simples, leve e rápido.
 
-- 🔽Downloader: 6398449
+- 🔽Downloader/FreeSail: 6398449
 
 - [Github](https://github.com/opentvproject/opentv)
 
@@ -181,7 +181,7 @@ Este leitor de IPTV também é simples, leve e rápido.
 
 Leitor de IPTV completo com um interface agradável que funciona em múltiplos sistemas operativos.
 
-- 🔽Downloader: 8871993
+- 🔽Downloader/FreeSail: 8871993
 
 - [Github](https://github.com/teng-lin/patina-iptv)
 
@@ -193,7 +193,7 @@ Leitor de IPTV completo com um interface agradável que funciona em múltiplos s
 
 Este leitor de IPTV pode ser usado no Android Auto (modo estacionado).
 
-- 🔽Downloader: 9528194
+- 🔽Downloader/FreeSail: 9528194
 
 - [Github](https://github.com/LumoraPlayer/Lumora)
 
@@ -205,7 +205,7 @@ Este leitor de IPTV pode ser usado no Android Auto (modo estacionado).
 
 Esta derivação do Nuvio integra televisão em directo.
 
-- 🔽Downloader: 6532491
+- 🔽Downloader/FreeSail: 6532491
 
 - [Github](https://github.com/homelessbrian/NuvioPlusIPTV)
 
@@ -217,7 +217,7 @@ Esta derivação do Nuvio integra televisão em directo.
 
 Esta derivação do Nuvio também integra televisão em directo.
 
-- 🔽Downloader: 4137716
+- 🔽Downloader/FreeSail: 4137716
 
 - [Github](https://github.com/zoga2o3-ops/Nuvio-One)
 
@@ -229,7 +229,7 @@ Esta derivação do Nuvio também integra televisão em directo.
 
 Este leitor de IPTV é bastante completo com suporte para servidores Jellyfin e addons do Stremio.
 
-- 🔽Downloader: 6443624
+- 🔽Downloader/FreeSail: 6443624
 
 - [Github](https://github.com/Davidona/StreamVault-IPTV)
 
@@ -241,7 +241,7 @@ Este leitor de IPTV é bastante completo com suporte para servidores Jellyfin e 
 
 Este leitor de IPTV também é bastante completo. Suporta servidores Jellyfin e addons do Stremio.
 
-- 🔽Downloader: 8689373
+- 🔽Downloader/FreeSail: 8689373
 
 - [Github](https://github.com/NoXqc/VesperTV)
 
@@ -253,7 +253,7 @@ Este leitor de IPTV também é bastante completo. Suporta servidores Jellyfin e 
 
 Este é o leitor de IPTV recomendado para LG webOS, mas também pode ser instalado em Android TV.
 
-- 🔽Downloader: 4496169
+- 🔽Downloader/FreeSail: 4496169
 
 - [Github](https://github.com/ohmybahgosh/TiviBro)
 
@@ -265,7 +265,7 @@ Este é o leitor de IPTV recomendado para LG webOS, mas também pode ser instala
 
 Outro leitor de IPTV bastante completo.
 
-- 🔽Downloader: 4308278
+- 🔽Downloader/FreeSail: 4308278
 
 - [Github](https://github.com/ahXN00/OwnTV)
 
@@ -275,7 +275,7 @@ Outro leitor de IPTV bastante completo.
 
 Outro leitor de IPTV com muito potencial.
 
-- 🔽Downloader: 4200542
+- 🔽Downloader/FreeSail: 4200542
 
 - [Github](https://github.com/Emrodev/IPVIO-Stream)
 
