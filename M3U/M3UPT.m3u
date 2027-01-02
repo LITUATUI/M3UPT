@@ -542,7 +542,9 @@ https://crtvg-europa.flumotion.cloud/manifest.mpd
 
 #EXTINF:-1 group-title="TV" tvg-id="CanalMalagaRTV.es" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CanalMalagaRTV.es.png",Canal Málaga
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-http://canalmalaga-tv-live.flumotion.com/playlist.m3u8
+#EXTVLCOPT:http-origin=https://www.canalmalaga.es
+#EXTVLCOPT:http-referrer=https://www.canalmalaga.es/
+https://canalmalaga-tv-live.flumotion.com/playlist.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="AragonTVInternacional.es" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/AragonTVInternacional.es.png",Aragón TV Internacional
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
@@ -564,14 +566,20 @@ https://cdn1.etbon.eus/etb2/index.mpd
 
 #EXTINF:-1 group-title="TV" tvg-id="CanalExtremaduraSatelite.es" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CanalExtremaduraSatelite.es.png",Canal Extremadura TV
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-origin=https://www.canalextremadura.app
+#EXTVLCOPT:http-referrer=https://www.canalextremadura.app/
 https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="TV3CAT.es" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TV3CAT.es.png",3Cat
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-origin=https://www.3cat.cat
+#EXTVLCOPT:http-referrer=https://www.3cat.cat/
 https://directes3-tv-int.3catdirectes.cat/live-content/tvi-hls/master.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="3CatInfo.es" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/3CatInfo.es.png",3Cat Info
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-origin=https://www.3cat.cat
+#EXTVLCOPT:http-referrer=https://www.3cat.cat/
 https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/master.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="CubavisionInternacional.cu" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CubavisionInternacional.cu.png",Cubavisión Internacional
@@ -592,7 +600,7 @@ https://azt-mun.otteravision.com/azt/mun/mun.m3u8
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-origin=https://www.rainews.it
 #EXTVLCOPT:http-referrer=https://www.rainews.it/
-http://edge02.cdn.omxx.net/live/it/it/unit/rai-news-24/index.m3u8
+https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="savoir.ca" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b4/Savoir_media.png",Canal Savoir
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
@@ -644,7 +652,7 @@ http://146.19.49.197:81/live/loco_hi/index.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="Gulli.fr" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Gulli.fr.png",Gulli
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#http://99.27.51.147:8080/Gulli/index.m3u8
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/gulli/live.livx/playlist.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="ONFM.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/ONFM.pt.png",On FM Portugal
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
@@ -2189,12 +2197,6 @@ https://cdn-euronews.akamaized.net/live/eds/euronews-pt/25040/index.m3u8
 #EXTINF:-1 group-title="Fallback" tvg-id="EuronewsPortuguese.fr" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/EuronewsPortuguese.fr.png",Euronews PT
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8
-
-#EXTINF:-1 group-title="Fallback" tvg-id="RaiNews24.it" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RaiNews24.it.png",Rai News 24
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-origin=https://www.rainews.it
-#EXTVLCOPT:http-referrer=https://www.rainews.it/
-https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
 
 #EXTINF:-1 group-title="Fallback" tvg-id="RaiNews24.it" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RaiNews24.it.png",Rai News 24
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
