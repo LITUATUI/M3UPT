@@ -550,13 +550,17 @@ http://canalmalaga-tv-live.flumotion.com/playlist.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="ETB1.es" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/ETB1.es.png",ETB 1
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://www.eitb.eus/
-https://multimedia.eitb.eus/live-content/etb1eus-hls/master.m3u8
+#EXTVLCOPT:http-origin=https://etbon.eus
+#EXTVLCOPT:http-referrer=https://etbon.eus/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|63a36f1a6d2c405fadafc31e0d6b3472:efad08554bfca46e2692a8df08f7db96
+https://cdn1.etbon.eus/etb1/index.mpd
 
 #EXTINF:-1 group-title="TV" tvg-id="ETB2.es" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/ETB2.es.png",ETB 2
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://www.eitb.eus/
-https://multimedia.eitb.eus/live-content/etb2eus-hls/master.m3u8
+#EXTVLCOPT:http-origin=https://etbon.eus
+#EXTVLCOPT:http-referrer=https://etbon.eus/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|83cbc8d4768040d3bc340a46ead80b90:27c466bcb97645a1befe82dd9c30d0e9
+https://cdn1.etbon.eus/etb2/index.mpd
 
 #EXTINF:-1 group-title="TV" tvg-id="CanalExtremaduraSatelite.es" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CanalExtremaduraSatelite.es.png",Canal Extremadura TV
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
@@ -2253,6 +2257,16 @@ https://amg01131-tracetv-traceurban-klowdtv-utiqd.amagi.tv/playlist/amg01131-tra
 #EXTINF:-1 group-title="Fallback" tvg-id="TraceUrban.fr" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TraceUrban.fr.png",Trace Urban
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://channels.trace.plus/Traceprod/URBAN_AFRIC_FR_hd/index.m3u8
+
+#EXTINF:-1 group-title="Fallback" tvg-id="ETB1.es" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/ETB1.es.png",ETB 1
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://www.eitb.eus/
+https://multimedia.eitb.eus/live-content/etb1eus-hls/master.m3u8
+
+#EXTINF:-1 group-title="Fallback" tvg-id="ETB2.es" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/ETB2.es.png",ETB 2
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://www.eitb.eus/
+https://multimedia.eitb.eus/live-content/etb2eus-hls/master.m3u8
 
 
 # New DRM implementation test for IPTV app devs - https://github.com/xbmc/inputstream.adaptive/wiki/Integration-DRM
