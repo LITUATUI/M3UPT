@@ -660,7 +660,7 @@ https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="RadioSines.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RadioSines.pt.png",Rádio Sines
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-https://load-balancer.azotosolutions.com/cdnedge19/smil:live19.smil/playlist.m3u8
+https://load-balancer.azotosolutions.com/cdnedge19/smil:live19.smil/manifest.mpd
 
 #EXTINF:-1 group-title="TV" tvg-id="RadioTVSalOne.cv" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RadioTVSalOne.cv.png",Rádio TV Sal One
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
@@ -720,15 +720,21 @@ https://xite-rakuten.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="NRG91.gr" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/NRG91.gr.png",NRG 91 TV
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-origin=https://nrg91.gr
+#EXTVLCOPT:http-referrer=https://nrg91.gr/
 http://tv.nrg91.gr:1935/onweb/live/playlist.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="myDeejay.it" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/myDeejay.it.png",DeeJay TV
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-https://streamcdng5-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8
+#EXTVLCOPT:http-origin=https://video.deejay.it
+#EXTVLCOPT:http-referrer=https://video.deejay.it/
+https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="4fun.pl" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/4fun.pl.png",4Fun.TV
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-https://stream.4fun.tv:8888/hls/4f_high/index.m3u8
+#EXTVLCOPT:http-origin=https://4fun.tv
+#EXTVLCOPT:http-referrer=https://4fun.tv/
+https://stream.4fun.tv:8888/hd/4fun.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="KpopTVPlay.br" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/KpopTVPlay.br.png",KpopTV Play
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
@@ -745,7 +751,7 @@ https://stream1.xdevel.com/video0s975817-1182/stream/playlist.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="ColosalTV.cr" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/ColosalTV.cr.png",Colosal TV
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-http://tv.ticosmedia.com:1935/COLOSAL/COLOSAL/playlist.m3u8
+http://tv.ticosmedia.com:1935/COLOSAL/COLOSAL/manifest.mpd
 
 #EXTINF:-1 group-title="TV" tvg-id="CaliforniaMusicChannel.us" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CaliforniaMusicChannel.us.png",California Music Channel
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
@@ -887,67 +893,67 @@ https://5c643ed5107b7.streamlock.net/cancaonova/CancaoNova.stream/manifest.mpd
 #EXTINF:-1 radio="true" group-title="Rádios" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena1.png",Rádio RTP Antena 1
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-origin=https://www.rtp.pt
-https://streaming-live.rtp.pt/liveradio/antena180a/playlist.m3u8
+https://streaming-live.rtp.pt/liveradio/antena180a/manifest.mpd
 
 #EXTINF:-1 radio="true" group-title="Rádios" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena2.png",Rádio RTP Antena 2
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-origin=https://www.rtp.pt
-https://streaming-live.rtp.pt/liveradio/antena280a/playlist.m3u8
+https://streaming-live.rtp.pt/liveradio/antena280a/manifest.mpd
 
 #EXTINF:-1 radio="true" group-title="Rádios" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena3.png",Rádio RTP Antena 3
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-origin=https://www.rtp.pt
-https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8
+https://streaming-live.rtp.pt/liveradio/antena380a/manifest.mpd
 
 #EXTINF:-1 radio="true" group-title="Rádios" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Antena1-Açores.png",RTP Antena 1 Açores
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-origin=https://www.rtp.pt
-https://streaming-live.rtp.pt/liveradio/antena1acores80a/playlist.m3u8
+https://streaming-live.rtp.pt/liveradio/antena1acores80a/manifest.mpd
 
 #EXTINF:-1 radio="true" group-title="Rádios" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Antena1-Madeira.png",RTP Antena 1 Madeira
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-origin=https://www.rtp.pt
-https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8
+https://streaming-live.rtp.pt/liveradio/antena1madeira80a/manifest.mpd
 
 #EXTINF:-1 radio="true" group-title="Rádios" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Antena3-Madeira.png",RTP Antena 3 Madeira
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-origin=https://www.rtp.pt
-https://streaming-live.rtp.pt/liveradio/antena3madeira80a/playlist.m3u8
+https://streaming-live.rtp.pt/liveradio/antena3madeira80a/manifest.mpd
 
 #EXTINF:-1 radio="true" group-title="Rádios" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTP-Mundo.png",Rádio RTP Mundo
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-origin=https://www.rtp.pt
-https://streaming-live.rtp.pt/liveradio/rdpint80a/playlist.m3u8
+https://streaming-live.rtp.pt/liveradio/rdpint80a/manifest.mpd
 
 #EXTINF:-1 radio="true" group-title="Rádios" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTP-África.png",Rádio RTP África
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-origin=https://www.rtp.pt
-https://streaming-live.rtp.pt/liveradio/rdpafrica80a/playlist.m3u8
+https://streaming-live.rtp.pt/liveradio/rdpafrica80a/manifest.mpd
 
 #EXTINF:-1 radio="true" group-title="Rádios" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena1vida.png",Rádio RTP Vida
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-origin=https://www.rtp.pt
-https://streaming-live.rtp.pt/liveradio/vida80a/playlist.m3u8
+https://streaming-live.rtp.pt/liveradio/vida80a/manifest.mpd
 
 #EXTINF:-1 radio="true" group-title="Rádios" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/radiolusitania.png",Rádio RTP Lusitânia
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-origin=https://www.rtp.pt
-https://streaming-live.rtp.pt/liveradio/lusitania80a/playlist.m3u8
+https://streaming-live.rtp.pt/liveradio/lusitania80a/manifest.mpd
 
 #EXTINF:-1 radio="true" group-title="Rádios" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena1fado.png",Rádio RTP Fado
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-origin=https://www.rtp.pt
-https://streaming-live.rtp.pt/liveradio/antena1fado80a/playlist.m3u8
+https://streaming-live.rtp.pt/liveradio/antena1fado80a/manifest.mpd
 
 #EXTINF:-1 radio="true" group-title="Rádios" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena2jazzin.png",Rádio RTP Jazzin'
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-origin=https://www.rtp.pt
-https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8
+https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/manifest.mpd
 
 #EXTINF:-1 radio="true" group-title="Rádios" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena2opera.png",Rádio RTP Ópera
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-origin=https://www.rtp.pt
-https://streaming-live.rtp.pt/liveradio/antena2opera80a/playlist.m3u8
+https://streaming-live.rtp.pt/liveradio/antena2opera80a/manifest.mpd
 
 #EXTINF:-1 radio="true" group-title="Rádios" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/radioamalialogo.png",Rádio Amália
 http://link.radios.pt/amalia?1487014253471.mp3
@@ -1058,7 +1064,7 @@ https://stream-hls.bauermedia.pt/batidafm.aac/playlist.m3u8
 https://s5.radio.co/s9c516a065/listen
 
 #EXTINF:-1 radio="true" group-title="Rádios" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo_RadioZigZag.png",Rádio RTP Zig Zag
-https://streaming-live.rtp.pt/liveradio/zigzag80a/playlist.m3u8
+https://streaming-live.rtp.pt/liveradio/zigzag80a/manifest.mpd
 
 #EXTINF:-1 radio="true" group-title="Rádios" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/radio-quinta-do-conde.png",Rádio Quinta do Conde
 https://sp0.redeaudio.com/8100/stream
@@ -1169,586 +1175,583 @@ https://uk2.streamingpulse.com/ssl/vcr2
 # Beachcam
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Vila Praia de Âncora
-https://video-auth1.iol.pt/beachcam/bcvilapraiadeancora/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcvilapraiadeancora/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Viana do Castelo | Afife | Arda
-https://video-auth1.iol.pt/beachcam/bcafife/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcafife/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Viana do Castelo | Cabedelo
-https://video-auth1.iol.pt/beachcam/bccabedeloviana/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bccabedeloviana/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Esposende
-https://video-auth1.iol.pt/beachcam/bcesposende/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcesposende/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Esposende | Foz Do Rio Cávado
-https://video-auth1.iol.pt/beachcam/bcfarolesposende/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcfarolesposende/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Ofir
-https://video-auth1.iol.pt/beachcam/bcofir/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcofir/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Apúlia
-https://video-auth1.iol.pt/beachcam/bcapulia/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcapulia/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Vila do Conde | Caxinas
-https://video-auth1.iol.pt/beachcam/bccaxinas/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bccaxinas/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Leça da Palmeira
-https://video-auth1.iol.pt/beachcam/lecadapalmeira/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/lecadapalmeira/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Leça da Palmeira | Panorâmica | Aterro
-https://video-auth1.iol.pt/beachcam/bcfarolleca/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcfarolleca/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Matosinhos
-https://video-auth1.iol.pt/beachcam/matosinhos/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/matosinhos/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Porto | Homem do Leme
-https://video-auth1.iol.pt/beachcam/bchomemdoleme/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bchomemdoleme/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Porto | Carneiro
-https://video-auth1.iol.pt/beachcam/bccarneiro/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bccarneiro/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia Canide NORTE | SUL
-https://video-auth1.iol.pt/beachcam/bccanidelo/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bccanidelo/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Espinho | Panorâmica
-https://video-auth1.iol.pt/beachcam/espinho/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/espinho/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Espinho | Pico do casino | Estática
-https://video-auth1.iol.pt/beachcam/bcespinhofixa/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcespinhofixa/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Espinho | Silvalde
-https://video-auth1.iol.pt/beachcam/bcsilvade/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcsilvade/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Espinho | Silvalde | Estática |
-https://video-auth1.iol.pt/beachcam/bcsilvadefixa/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcsilvadefixa/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Esmoriz
-https://video-auth1.iol.pt/beachcam/esmoriz/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/esmoriz/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Furadouro
-https://video-auth1.iol.pt/beachcam/furadouro/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/furadouro/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia da Torreira
-https://video-auth1.iol.pt/beachcam/torreira/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/torreira/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia de São Jacinto | Barra
-https://video-auth1.iol.pt/beachcam/bcfarolbarra/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcfarolbarra/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia da Barra
-https://video-auth1.iol.pt/beachcam/aveiro/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/aveiro/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Costa Nova (Ílhavo)
-https://video-auth1.iol.pt/beachcam/costanova/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/costanova/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Vagueira | Casablanca
-https://video-auth1.iol.pt/beachcam/vagueiracasablanca/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/vagueiracasablanca/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Vagueira | Labrego
-https://video-auth1.iol.pt/beachcam/bclabrego/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bclabrego/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Vagueira | Areão
-https://video-auth1.iol.pt/beachcam/bcareao/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcareao/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia de Mira
-https://video-auth1.iol.pt/beachcam/bcmira/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcmira/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia da Tocha
-https://video-auth1.iol.pt/beachcam/bctocha/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bctocha/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Murtinheira
-https://video-auth1.iol.pt/beachcam/bcmurtinheira/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcmurtinheira/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Figueira da Foz | Buarcos | Estática
-https://video-auth1.iol.pt/beachcam/bcbuarcos/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcbuarcos/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Figueira da Foz | Buarcos
-https://video-auth1.iol.pt/beachcam/bcfigueiradois/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcfigueiradois/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Figueira da Foz | Panorâmica
-https://video-auth1.iol.pt/beachcam/figueiradafoz/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/figueiradafoz/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Figueira da Foz | Cabedelo
-https://video-auth1.iol.pt/beachcam/bcfigueiracabeledo/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcfigueiracabeledo/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia Osso da Baleia
-https://video-auth1.iol.pt/beachcam/ossodabaleia/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/ossodabaleia/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia do Pedrógão
-https://video-auth1.iol.pt/beachcam/praiapedrogao/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/praiapedrogao/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia da Vieira
-https://video-auth1.iol.pt/beachcam/bcvieira/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcvieira/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",São Pedro de Moel
-https://video-auth1.iol.pt/beachcam/bcsaopedromoel/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcsaopedromoel/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Pedra do Ouro
-https://video-auth1.iol.pt/beachcam/bcpraiaouro/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcpraiaouro/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Paredes da Vitória
-https://video-auth1.iol.pt/beachcam/bcparedesvitoria/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcparedesvitoria/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Nazaré - Praia do Norte
-https://video-auth1.iol.pt/beachcam/canhaonazare/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/canhaonazare/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Nazaré | Praia do Norte Panorâmica
-https://video-auth1.iol.pt/beachcam/nazareparadonorte/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/nazareparadonorte/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Nazaré | Forte S. Miguel Arcanjo Panorâmica Norte
-https://video-auth1.iol.pt/beachcam/bcarcanjo1/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcarcanjo1/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Nazaré | Forte S. Miguel Arcanjo Panorâmica
-https://video-auth1.iol.pt/beachcam/bcarcanjo2/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcarcanjo2/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Nazaré | Forte S. Miguel Arcanjo
-https://video-auth1.iol.pt/beachcam/bcarcanjo3/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcarcanjo3/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Nazaré | Forte S. Miguel Arcanjo | Baía
-https://video-auth1.iol.pt/beachcam/bcarcanjopraia/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcarcanjopraia/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Nazaré | Praia da Vila
-https://video-auth1.iol.pt/beachcam/nazarepraiadavila/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/nazarepraiadavila/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Nazaré | Porto de Abrigo
-https://video-auth1.iol.pt/beachcam/bcportodeabrigo/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcportodeabrigo/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",São Martinho do Porto
-https://video-auth1.iol.pt/beachcam/bcsaomartinho/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcsaomartinho/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Foz do Arelho
-https://video-auth1.iol.pt/beachcam/bcfozdoarelho/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcfozdoarelho/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Peniche | Lagide | Estática
-https://video-auth1.iol.pt/beachcam/bclagidefixa/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bclagidefixa/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Peniche | Lagide | Cantinho da baía
-https://video-auth1.iol.pt/beachcam/lagide/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/lagide/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Peniche | Cantinho da Baia | Estática
-https://video-auth1.iol.pt/beachcam/bcbalealcantinho/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcbalealcantinho/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Peniche | Baleal | Panorâmica
-https://video-auth1.iol.pt/beachcam/bcbalealgeral/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcbalealgeral/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Peniche | SuperTubos | Molhe Leste
-https://video-auth1.iol.pt/beachcam/supertubos/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/supertubos/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Peniche | Molhe Leste | Estática
-https://video-auth1.iol.pt/beachcam/bcmolheleste/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcmolheleste/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Peniche | Supertubos | Estática
-https://video-auth1.iol.pt/beachcam/bcsupertubosfixa/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcsupertubosfixa/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Peniche | Consolação
-https://video-auth1.iol.pt/beachcam/bcconsolacao/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcconsolacao/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Areia Branca
-https://video-auth1.iol.pt/beachcam/bcareiabranca/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcareiabranca/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia de Santa Rita
-https://video-auth1.iol.pt/beachcam/vimeiro/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/vimeiro/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Santa Cruz | Navio
-https://video-auth1.iol.pt/beachcam/santacruz/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/santacruz/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Santa Cruz | Praia Azul
-https://video-auth1.iol.pt/beachcam/bcpraiaazul/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcpraiaazul/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia da Calada
-https://video-auth1.iol.pt/beachcam/praiadacalada/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/praiadacalada/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",São Lourenço
-https://video-auth1.iol.pt/beachcam/saolourenco/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/saolourenco/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Ribeira D´Ilhas
-https://video-auth1.iol.pt/beachcam/bcmafraribeira/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcmafraribeira/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Ribeira D´Ilhas | Estática
-https://video-auth1.iol.pt/beachcam/bcribeirafixa/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcribeirafixa/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Ericeira | Reef | Pedra Branca
-https://video-auth1.iol.pt/beachcam/ericeiraspots/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/ericeiraspots/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Matadouro
-https://video-auth1.iol.pt/beachcam/matadouroskatepark/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/matadouroskatepark/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia dos Pescadores
-https://video-auth1.iol.pt/beachcam/bcpescadores/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcpescadores/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Ericeira | Praia do Sul
-https://video-auth1.iol.pt/beachcam/praiadosulericeira/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/praiadosulericeira/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Foz do Lizandro
-https://video-auth1.iol.pt/beachcam/fozdolizandro/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/fozdolizandro/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",São Julião
-https://video-auth1.iol.pt/beachcam/bcsaojuliao/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcsaojuliao/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia do Magoito
-https://video-auth1.iol.pt/beachcam/bcmagoito/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcmagoito/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia das Maçãs
-https://video-auth1.iol.pt/beachcam/praiadasmacas/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/praiadasmacas/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia Pequena
-https://video-auth1.iol.pt/beachcam/bcpraiapequena/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcpraiapequena/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia Grande | Norte
-https://video-auth1.iol.pt/beachcam/praiagrande/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/praiagrande/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia Grande | Sul
-https://video-auth1.iol.pt/beachcam/praiagrande2/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/praiagrande2/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia da Adraga
-https://video-auth1.iol.pt/beachcam/bcadraga/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcadraga/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia do Guincho | Norte
-https://video-auth1.iol.pt/beachcam/praiaguinchonorte/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/praiaguinchonorte/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia do Guincho | Estática
-https://video-auth1.iol.pt/beachcam/bcguinchofixa/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcguinchofixa/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia do Guincho | Sul
-https://video-auth1.iol.pt/beachcam/praiaguinchosul/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/praiaguinchosul/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia da Cresmina
-https://video-auth1.iol.pt/beachcam/crismina/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/crismina/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Baía de Cascais
-https://video-auth1.iol.pt/beachcam/praiadospescadores/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/praiadospescadores/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia da Conceição e Duquesa
-https://video-auth1.iol.pt/beachcam/conceicao/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/conceicao/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia das Moitas
-https://video-auth1.iol.pt/beachcam/moitas/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/moitas/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia das Moitas | Estática
-https://video-auth1.iol.pt/beachcam/bctamarizfixa/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bctamarizfixa/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia do Tamariz
-https://video-auth1.iol.pt/beachcam/tamariz/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/tamariz/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",São João do Estoril
-https://video-auth1.iol.pt/beachcam/saojoaodoestoril/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/saojoaodoestoril/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",São Pedro do Estoril
-https://video-auth1.iol.pt/beachcam/saopedroestoria/playlist.m3u8
-
-#EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",São Pedro do Estoril
-http://video-auth1.iol.pt:1935/beachcam/saopedroestoria/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/saopedroestoria/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",São Pedro do Estoril | Bico Estática
-https://video-auth1.iol.pt/beachcam/bcsaopedrofixa/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcsaopedrofixa/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Bafureira | Estática
-https://video-auth1.iol.pt/beachcam/bcbafureirafixa/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcbafureirafixa/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia das Avencas
-https://video-auth1.iol.pt/beachcam/praiadasavencas/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/praiadasavencas/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Parede
-https://video-auth1.iol.pt/beachcam/parede/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/parede/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Parede | Estática
-https://video-auth1.iol.pt/beachcam/bcparedefixa/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcparedefixa/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Carcavelos
-https://video-auth1.iol.pt/beachcam/carcavelos/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/carcavelos/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Carcavelos | Calhau
-https://video-auth1.iol.pt/beachcam/carcavelos2/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/carcavelos2/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Carcavelos | Calhau | Estática
-https://video-auth1.iol.pt/beachcam/bccarcaveloscalhaufixa/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bccarcaveloscalhaufixa/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Carcavelos | Norte | Estática
-https://video-auth1.iol.pt/beachcam/bccarcavelosnortefixa/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bccarcavelosnortefixa/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia da Torre
-https://video-auth1.iol.pt/beachcam/bctorre/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bctorre/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Santo Amaro
-https://video-auth1.iol.pt/beachcam/santoamaro/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/santoamaro/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Santo Amaro | Estática
-https://video-auth1.iol.pt/beachcam/santoamarofixa/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/santoamarofixa/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Paço de Arcos
-https://video-auth1.iol.pt/beachcam/parcos/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/parcos/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Paço de Arcos | Estática
-https://video-auth1.iol.pt/beachcam/pacodearcosfixa/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/pacodearcosfixa/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Costa de Caparica | Praia Norte | Estática
-https://video-auth1.iol.pt/beachcam/bccostasantoantonio/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bccostasantoantonio/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Costa de Caparica | São João | Cova do Vapor
-https://video-auth1.iol.pt/beachcam/bccostasaojoao/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bccostasaojoao/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Costa de Caparica | São João | Estática
-https://video-auth1.iol.pt/beachcam/bccostasaojoaofixa/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bccostasaojoaofixa/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Costa de Caparica | Praia do Norte
-https://video-auth1.iol.pt/beachcam/costacaparicasaojoao/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/costacaparicasaojoao/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Costa de Caparica | CDS NORTE | Estática
-https://video-auth1.iol.pt/beachcam/bccaparicanortefixa/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bccaparicanortefixa/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Costa de Caparica | CDS NORTE
-https://video-auth1.iol.pt/beachcam/costacaparicacds/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/costacaparicacds/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Costa de Caparica | CDS SUL | Estática
-https://video-auth1.iol.pt/beachcam/bcdrbernard/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcdrbernard/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Costa de Caparica | CDS SUL
-https://video-auth1.iol.pt/beachcam/costacaparicabernard/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/costacaparicabernard/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Costa de Caparica | Tarquínio | Estática
-https://video-auth1.iol.pt/beachcam/bctarquinho2/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bctarquinho2/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Costa de Caparica | Tarquínio
-https://video-auth1.iol.pt/beachcam/bctarquinho/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bctarquinho/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Costa de Caparica | Praia Nova | Estática
-https://video-auth1.iol.pt/beachcam/bcnovapraia/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcnovapraia/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Costa de Caparica | Praia Nova
-https://video-auth1.iol.pt/beachcam/bccaparicanovapraia/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bccaparicanovapraia/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Costa de Caparica | Nova Praia
-https://video-auth1.iol.pt/beachcam/bcbarracuda/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcbarracuda/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Costa de Caparica | Riviera
-https://video-auth1.iol.pt/beachcam/riviera/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/riviera/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Costa de Caparica | Praia da Sereia | Morena
-https://video-auth1.iol.pt/beachcam/bcwaikiki/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcwaikiki/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Fonte da Telha | Norte
-https://video-auth1.iol.pt/beachcam/fontedatelha/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/fontedatelha/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Fonte da Telha | SUL
-https://video-auth1.iol.pt/beachcam/bcbambu/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcbambu/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Lagoa de Albufeira
-https://video-auth1.iol.pt/beachcam/bclagoaalbufeira/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bclagoaalbufeira/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia do Meco
-https://video-auth1.iol.pt/beachcam/bcmeco/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcmeco/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia das Bicas
-https://video-auth1.iol.pt/beachcam/bcpraiadasbicas/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcpraiadasbicas/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia Sesimbra
-https://video-auth1.iol.pt/beachcam/sesimbra/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/sesimbra/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Portinho da Arrábida
-https://video-auth1.iol.pt/beachcam/bcportinho/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcportinho/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Albarquel
-https://video-auth1.iol.pt/beachcam/bcalbarquel/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcalbarquel/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Troia
-https://video-auth1.iol.pt/beachcam/bctroia/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bctroia/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Comporta
-https://video-auth1.iol.pt/beachcam/bccomporta/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bccomporta/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia do Carvalhal
-https://video-auth1.iol.pt/beachcam/carvalhal/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/carvalhal/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Lagoa de Santo André
-https://video-auth1.iol.pt/beachcam/bcsantoandre/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcsantoandre/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",São Torpes
-https://video-auth1.iol.pt/beachcam/saotorpes/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/saotorpes/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",São Torpes | Estática
-https://video-auth1.iol.pt/beachcam/bcsaotorpes2/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcsaotorpes2/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",V.N.Milfontes | Farol
-https://video-auth1.iol.pt/beachcam/bcfarol/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcfarol/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",V.N.Milfontes | Franquia
-https://video-auth1.iol.pt/beachcam/bcfranquia/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcfranquia/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",V.N.Milfontes | Furnas Mar
-https://video-auth1.iol.pt/beachcam/furnasmar/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/furnasmar/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Almograve
-https://video-auth1.iol.pt/beachcam/bcalmograve/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcalmograve/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Zambujeira do Mar
-https://video-auth1.iol.pt/beachcam/zambujeira/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/zambujeira/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Carvalhal
-https://video-auth1.iol.pt/beachcam/bccarvalhalodemira/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bccarvalhalodemira/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Odeceixe
-https://video-auth1.iol.pt/beachcam/bcodeceixe/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcodeceixe/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia da Amoreira
-https://video-auth1.iol.pt/beachcam/bcamoreira/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcamoreira/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Monte Clérigo
-https://video-auth1.iol.pt/beachcam/bcmonteclerigo/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcmonteclerigo/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Arrifana
-https://video-auth1.iol.pt/beachcam/arrifana/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/arrifana/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia do Amado
-https://video-auth1.iol.pt/beachcam/bcamado/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcamado/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Cordoama
-https://video-auth1.iol.pt/beachcam/cordoama/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/cordoama/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Sagres
-https://video-auth1.iol.pt/beachcam/bcsagres/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcsagres/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia da Luz
-https://video-auth1.iol.pt/beachcam/luz/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/luz/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Meia Praia
-https://video-auth1.iol.pt/beachcam/meiapraia/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/meiapraia/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Alvor
-https://video-auth1.iol.pt/beachcam/alvor/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/alvor/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Alvor Nascente
-https://video-auth1.iol.pt/beachcam/bcalvornascente/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcalvornascente/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia do Alemão
-https://video-auth1.iol.pt/beachcam/bcalemao/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcalemao/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia do Vau
-https://video-auth1.iol.pt/beachcam/bcvauportimao/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcvauportimao/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Portimão | Praia do Amado
-https://video-auth1.iol.pt/beachcam/bcamadoportimao/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcamadoportimao/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia da Rocha | Miradouro
-https://video-auth1.iol.pt/beachcam/bcmiradourorocha/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcmiradourorocha/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia da Rocha Panorâmica
-https://video-auth1.iol.pt/beachcam/praiadarocha/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/praiadarocha/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia da Rocha | Estática
-https://video-auth1.iol.pt/beachcam/bcrochaportimao/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcrochaportimao/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia da Rocha | Marina
-https://video-auth1.iol.pt/beachcam/bcrochaportimao2/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcrochaportimao2/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Ferragudo | Praia Grande
-https://video-auth1.iol.pt/beachcam/ferragudo/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/ferragudo/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Carvoeiro
-https://video-auth1.iol.pt/beachcam/carvoeiro/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/carvoeiro/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Senhora da Rocha e Praia Nova
-https://video-auth1.iol.pt/beachcam/bcigreja/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcigreja/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Armação de Pêra
-https://video-auth1.iol.pt/beachcam/armacaodepera/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/armacaodepera/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia da Galé
-https://video-auth1.iol.pt/beachcam/bcgale/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcgale/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia do Peneco
-https://video-auth1.iol.pt/beachcam/praiadopeneco/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/praiadopeneco/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia da Falésia
-https://video-auth1.iol.pt/beachcam/vilamoura/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/vilamoura/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Vilamoura
-https://video-auth1.iol.pt/beachcam/bcloule1/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcloule1/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia Quarteira | Oeste
-https://video-auth1.iol.pt/beachcam/bcloule2/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcloule2/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia Quarteira | Este
-https://video-auth1.iol.pt/beachcam/bcloule3/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcloule3/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Faro | Praia de Faro Oeste
-https://video-auth1.iol.pt/beachcam/bcfaropraia/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcfaropraia/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Faro | Praia de Faro Este
-https://video-auth1.iol.pt/beachcam/bcfaro/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcfaro/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Faro | Ilha da Culatra
-https://video-auth1.iol.pt/beachcam/bcfarolfaro/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcfarolfaro/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Alagoa | Altura
-https://video-auth1.iol.pt/beachcam/bcalagoa/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcalagoa/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia Verde | Castro Marim
-https://video-auth1.iol.pt/beachcam/bcpraiaverde/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcpraiaverde/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Porto Santo
-https://video-auth1.iol.pt/beachcam/bcportosanto/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcportosanto/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Madeira | Praia da Maiata
-https://video-auth1.iol.pt/beachcam/bcmaiata/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcmaiata/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Madeira | Fajã da Areia
-https://video-auth1.iol.pt/beachcam/bcfaja/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcfaja/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Madeira | Seixal
-https://video-auth1.iol.pt/beachcam/bcmadeiraseixal/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcmadeiraseixal/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Madeira | Paul do Mar
-https://video-auth1.iol.pt/beachcam/bcpauldomar2/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcpauldomar2/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Madeira | Ponta Pequena
-https://video-auth1.iol.pt/beachcam/madeirajardimdomar/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/madeirajardimdomar/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Madeira | Jardim do Mar
-https://video-auth1.iol.pt/beachcam/jardimdomardois/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/jardimdomardois/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Açores - Ribeira Grande
-https://video-auth1.iol.pt/beachcam/bcribeiragrande/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcribeiragrande/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia das Rocas
-https://video-auth1.iol.pt/beachcam/praiadasrocas/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/praiadasrocas/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia Fluvial do Cabril
-https://video-auth1.iol.pt/beachcam/bccabril/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bccabril/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Praia Fluvial Lago Azul
-https://video-auth1.iol.pt/beachcam/bclagoazul/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bclagoazul/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Ferreira do Zêzere | Dornes
-https://video-auth1.iol.pt/beachcam/bcdornes/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcdornes/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Ferreira do Zêzere | Wake Park
-https://video-auth1.iol.pt/beachcam/bccableferreira/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bccableferreira/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Ski Clube Quinta Grande
-https://video-auth1.iol.pt/beachcam/bcquintagrande1/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcquintagrande1/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Lisboa | Belém
-https://video-auth1.iol.pt/beachcam/belem/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/belem/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Lisboa - Cais do Sodré
-https://video-auth1.iol.pt/beachcam/caisdosodre/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/caisdosodre/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Caxias
-https://video-auth1.iol.pt/beachcam/caxias/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/caxias/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Farol do Bugio Norte
-https://video-auth1.iol.pt/beachcam/bcbugio1/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcbugio1/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Farol do Bugio Sul
-https://video-auth1.iol.pt/beachcam/bcbugio2/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bcbugio2/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Viana do Castelo | Wake Park
-https://video-auth1.iol.pt/beachcam/bccabedelocablepark/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/bccabedelocablepark/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Boardriders | Skatepark
-https://video-auth1.iol.pt/beachcam/matadouroskate/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/matadouroskate/manifest.mpd
 
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Ria de Aveiro - Murtosa
-https://video-auth1.iol.pt/beachcam/murtosa/playlist.m3u8
+https://video-auth1.iol.pt/beachcam/murtosa/manifest.mpd
 
 
 # Eixo do Mal
